@@ -1,0 +1,65 @@
+{
+  "payload": {
+    "repositoryURL": "https://github.com/nasa/otac",
+    "homepageURL": "",
+    "downloadURL": "",
+    "disclaimerURL": "https://github.com/nasa/otac/blob/main/LICENSE.txt",
+    "laborHours": 320,
+    "languages": [
+      "NPSS"
+    ],
+    "name": "otac",
+    "contributors": [
+      {
+        "name": "Scott Jones",
+        "email": "scott.m.jones@nasa.gov",
+        "github": "smjones2025"
+      },
+      {
+        "name": "Thomas Lavelle",
+        "email": "thomas.m.lavelle@nasa.gov",
+        "github": "cheesie67"
+      }
+    ],
+    "tags": [
+      "NPSS",
+      "turbomachinery",
+      "meanline",
+      "pitchline",
+      "streamline",
+      "air breathing propulsion",
+      "engine cycle analysis",
+      "performance map",
+      "engine cycle design",
+      "turbomachinery design",
+      "velocity triangle",
+      "propulsion systems",
+      "object-oriented"
+    ],
+    "description": "The Object-oriented Turbomachinery Analysis Code (OTAC) is an object-oriented code that performs velocity triangle-based design and analysis of turbomachinery, commonly referred to as “meanline” or “pitchline” design and analysis and \"streamline\" design and analysis. OTAC is built upon the Numerical Propulsion System Simulation (NPSS) code.",
+    "contact": {
+      "email": "jeshurun.p.horton@nasa.gov",
+      "name": "Jeshurun Horton",
+      "phone": null,
+      "URL": ""
+    },
+    "date": {
+      "lastModified": "2026-12-15",
+      "metadataLastUpdated": "2026-12-15",
+      "created": "2026-12-15"
+    },
+    "organization": "GRC",
+    "permissions": {
+      "licenses": [
+        {
+          "name": "Apache-2.0",
+          "URL": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "usageType": "openSource",
+      "exemptionText": null
+    }
+  },
+  "contact_email": "SnjujeeDZz8iZZJ6CzKM3Fhb0WqqapIJ3EmHCRQDIjOrz7sJGVU40IUH",
+  "nonce": "HdUAbq46wT69oF78pai8/cDW5p2I3fcE"
+}
