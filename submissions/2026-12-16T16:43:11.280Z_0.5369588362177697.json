@@ -1,0 +1,51 @@
+{
+  "payload": {
+    "repositoryURL": "https://gitlab.larc.nasa.gov/sim-aid/ct-pore-inferencer",
+    "homepageURL": "",
+    "downloadURL": "",
+    "disclaimerURL": "",
+    "laborHours": 50,
+    "languages": [
+      "Python"
+    ],
+    "name": "CT Pore Inferencer",
+    "contributors": [
+      {
+        "name": "William C. Schneck, III",
+        "email": "william.c.schneck@nasa.gov",
+        "github": "wcschneck"
+      }
+    ],
+    "tags": [
+      "usg-artificial-intelligence",
+      "CT Segmentation",
+      "U-Net",
+      "Material Porosity"
+    ],
+    "description": "3D CT pore segmentation using trained U-Net models — NASA Langley Pore Classifier.\n\nSegments a 3D numpy volume (`.npy`) into material classes including pores,\nusing a slice-by-slice tiled inference strategy with Partition of Unity (POU)\nreconstruction for smooth, artifact-free results at tile boundaries.",
+    "contact": {
+      "email": "william.c.schneck@nasa.gov",
+      "name": "William C. Schneck, III",
+      "phone": null,
+      "URL": ""
+    },
+    "date": {
+      "lastModified": "2026-12-16",
+      "metadataLastUpdated": "2026-12-16",
+      "created": "2026-08-28"
+    },
+    "organization": "LaRC",
+    "permissions": {
+      "licenses": [
+        {
+          "name": "NASA Open Source",
+          "URL": "https://opensource.org/licenses/NASA-1.3"
+        }
+      ],
+      "usageType": "openSource",
+      "exemptionText": null
+    }
+  },
+  "contact_email": "uGCrecSSfNrfTXM+rQxghHiaKTWna3cGacHKEJYzg3/LP+15axfPMMLA",
+  "nonce": "Ik/4M8eGuB+YW44myQWzVQByPfrhKVXI"
+}
